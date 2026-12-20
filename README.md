@@ -12,9 +12,9 @@ A wrist flick calls a supply plane. This recording shows the island on day 24 at
 
 | First week | Night at camp | Ready to leave |
 | --- | --- | --- |
-| <img alt="Day six with a palm shelter" width="200" src="docs/screenshots/shelter.png"> | <img alt="Day nineteen with a signal flag and a glowing cabin" width="200" src="docs/screenshots/moonlight.png"> | <img alt="Day twenty-nine with crops and a raft" width="200" src="docs/screenshots/sunset.png"> |
+| <img alt="Day six with a palm shelter" width="200" src="docs/screenshots/shelter.png"> | <img alt="Day nineteen with a signal flag and a glowing cabin" width="200" src="docs/screenshots/moonlight.png"> | <img alt="Day twenty-four with crops and a raft" width="200" src="docs/screenshots/sunset.png"> |
 
-The watch uses its own 12- or 24-hour time, calendar and battery. The line under the daily journal shows how far through the month you are. Install midway through a month and you'll join the story in progress. The last day adapts to February and leap years. The island starts over on the first of each month.
+The watch shows a 12-hour clock with AM or PM, the date and battery level. The line under the daily journal shows how far through the month you are. Install midway through a month and you'll join the story in progress. The last day adapts to February and leap years. The island starts over on the first of each month.
 
 Watch for the survivor to wave and a parachute to deliver a crate. This animation lasts about 12 seconds and respects Quiet Time. The island otherwise updates at minute intervals. Sky colors follow local clock hours, with dawn at 6 AM, day at 8 AM, dusk at 5 PM and night at 8 PM.
 

@@ -482,14 +482,12 @@ static const uint8_t digits[10][7] = {{14, 27, 27, 27, 27, 27, 14}, {4, 12, 28, 
                                       {14, 24, 24, 30, 27, 27, 14}, {31, 3, 6, 6, 12, 12, 12},
                                       {14, 27, 27, 14, 27, 27, 14}, {14, 27, 27, 15, 3, 3, 14}};
 static void clock_art(void) {
-  int h = now.tm_hour;
-  bool military = clock_is_24h_style();
-  if (!military) h = (h + 11) % 12 + 1;
-  bool short_hours = h < 10 && !military;
+  int h = (now.tm_hour + 11) % 12 + 1;
+  bool short_hours = h < 10;
   int nums[] = {h / 10, h % 10, -1, now.tm_min / 10, now.tm_min % 10};
   int y = PBL_IF_ROUND_ELSE(27, 21);
   for (int shadow = 1; shadow >= 0; shadow--) {
-    int x = short_hours ? 34 : 22;
+    int x = (short_hours ? 34 : 22) - PBL_IF_ROUND_ELSE(6, 2);
     for (int d = short_hours; d < 5; d++) {
       if (d == 2) {
         for (int j = 0; j < 2; j++)
@@ -549,6 +547,8 @@ static void render(Layer *layer, GContext *ctx) {
   strftime(date, sizeof(date), "%a %d %b", &now);
   for (char *c = date; *c; c++)
     if (*c >= 'a' && *c <= 'z') *c -= 32;
+  label(ctx, now.tm_hour < 12 ? "AM" : "PM", ((now.tm_hour + 11) % 12 < 9 ? 122 : 133) - PBL_IF_ROUND_ELSE(6, 2),
+        PBL_IF_ROUND_ELSE(41, 32), GColorWhite);
   label(ctx, date, 60, PBL_IF_ROUND_ELSE(11, 2), GColorWhite);
   const char *entry = frame ? (frame >= 64 ? "Supplies!" : "Air drop")
                             : (day == days ? "Sail away!" : journal[day - 1]);
