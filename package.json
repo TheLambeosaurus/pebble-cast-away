@@ -1,0 +1,15 @@
+{
+  "name": "pebble-cast-away",
+  "author": "MakeAwesomeHappen",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "pebble": {
+    "displayName": "Cast Away",
+    "uuid": "dc74c7fb-5566-4f0f-b04b-9ba1ded879d3",
+    "sdkVersion": "3",
+    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "emery", "flint", "gabbro"],
+    "watchapp": { "watchface": true },
+    "resources": { "media": [] }
+  }
+}
